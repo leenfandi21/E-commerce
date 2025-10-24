@@ -12,8 +12,15 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('addresses', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+           $table->id();
+           $table->string('order_id');
+           $table->string('brand_id');
+           $table->string('name');
+           $table->string('street_address');
+           $table->string ('city');
+           $table->string ('state');
+           $table->string('zip_code');
+           $table->timestamps();
         });
     }
 
