@@ -20,8 +20,8 @@ return new class extends Migration
             $table->string('phone_num')->nullable();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
-            $table->string('confirm_password');
-            $table->rememberToken();
+          //  $table->string('confirm_password');
+        //    $table->rememberToken();
             $table->timestamps();
         });
 

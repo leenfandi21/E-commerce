@@ -24,7 +24,7 @@ class User extends Authenticatable implements JWTSubject
         'phone_num',
         'email',
         'password',
-        'confirm_password'
+       // 'confirm_password'
     ];
 
     /**
@@ -34,7 +34,7 @@ class User extends Authenticatable implements JWTSubject
      */
     protected $hidden = [
         'password',
-        'remember_token',
+      //  'remember_token',
     ];
 
     /**
