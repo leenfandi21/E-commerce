@@ -9,9 +9,9 @@ class Category extends Model
     //
     protected $fillable =[
         'name',
-           'image',
-            'slug' ,
-      'is_active'
+        'image',
+        'slug' ,
+        'is_active'
 
     ];
     /**

@@ -15,6 +15,8 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('email')->unique();
+            $table->rememberToken();
+
             $table->string('donations')->nullable();
             $table->string('states')->nullable();
             $table->string('phone_num')->nullable();
@@ -22,7 +24,10 @@ return new class extends Migration
             $table->string('password');
           //  $table->string('confirm_password');
         //    $table->rememberToken();
-            $table->timestamps();
+            $table->timestamp('updated_at')->nullable();
+            $table->timestamp('created_at')->nullable();
+
+      // $table->softDeletes();
         });
 
         Schema::create('password_reset_tokens', function (Blueprint $table) {
@@ -47,7 +52,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::dropIfExists('users');
-        Schema::dropIfExists('password_reset_tokens');
+       Schema::dropIfExists('password_reset_tokens');
         Schema::dropIfExists('sessions');
     }
 };

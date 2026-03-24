@@ -5,6 +5,7 @@ namespace App\Filament\Resources\CustomerResource\Pages;
 use App\Filament\Resources\CustomerResource;
 use Filament\Actions;
 use Filament\Resources\Pages\ListRecords;
+//use Filament\Tables\Actions\DeleteAction;
 
 class ListCustomers extends ListRecords
 {
@@ -14,6 +15,8 @@ class ListCustomers extends ListRecords
     {
         return [
             Actions\CreateAction::make(),
+          //  Actions\DeleteAction::make(),
         ];
     }
+
 }
